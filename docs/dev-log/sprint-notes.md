@@ -294,3 +294,7 @@
 ### Iteration 74 - 2026-12-17 11:22
 - **Change:** fix: guard against null payload fields during serialization (#74)
 - **Status:** Verified locally.
+
+### Iteration 75 - 2026-12-17 11:22
+- **Change:** docs: expand setup notes and environment configuration details (#75)
+- **Status:** Verified locally.
