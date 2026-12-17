@@ -290,3 +290,7 @@
 ### Iteration 73 - 2026-12-17 11:22
 - **Change:** chore: record integration test verification checklist (#73)
 - **Status:** Verified locally.
+
+### Iteration 74 - 2026-12-17 11:22
+- **Change:** fix: guard against null payload fields during serialization (#74)
+- **Status:** Verified locally.
