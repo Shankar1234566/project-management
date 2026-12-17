@@ -138,3 +138,7 @@
 ### Iteration 35 - 2026-12-17 11:22
 - **Change:** docs: expand setup notes and environment configuration details (#35)
 - **Status:** Verified locally.
+
+### Iteration 36 - 2026-12-17 11:22
+- **Change:** perf: note query optimization benchmarks for list endpoints (#36)
+- **Status:** Verified locally.
