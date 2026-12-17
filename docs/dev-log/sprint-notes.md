@@ -150,3 +150,7 @@
 ### Iteration 38 - 2026-12-17 11:22
 - **Change:** refactor: standardize module configuration defaults (#38)
 - **Status:** Verified locally.
+
+### Iteration 39 - 2026-12-17 11:22
+- **Change:** docs: update architecture decision record for state flow (#39)
+- **Status:** Verified locally.
